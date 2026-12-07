@@ -1,0 +1,1 @@
+# chess-tournament-rating-updator
